@@ -5,25 +5,23 @@
   },
   "about": {
     "title": "O meni",
-    "text": "Prvostupnik inženjer računarstva (bacc. ing. comp.)\nPrvostupnik računarstva usmjeren na backend razvoj. Iskustvo s Javom (Spring Boot), C#/.NET-om i Pythonom (FastAPI, SQLAlchemy, pandas). Tijekom prakse u MicroCacheu radio sam na backend i frontend funkcionalnostima sa Spring Bootom, Reactom i PostgreSQL-om, kontejnerizirao aplikacije Dockerom i radio u agilnom timu (Scrum, Kanban). Izrađujem i osobne backend projekte u Pythonu s automatiziranim testovima i CI-jem."
+    "text": "Prvostupnik inženjer računarstva usmjeren na razvoj softvera, prvenstveno backend. Tijekom stručne prakse u tvrtki MicroCache stekao sam praktično iskustvo u razvoju aplikacija u Spring Bootu, Reactu i PostgreSQL-u te u njihovom testiranju i deploymentu u agilnom okruženju. Kroz fakultetske i vlastite projekte razvijao sam znanje C#/.NET, Python (FastAPI) i Java tehnologija. Linux poznajem na osnovnoj razini – u radu koristim naredbeni redak (Git Bash) i Shell skripte, a imam i praktično iskustvo s produkcijskim deploymentom aplikacija uz Docker, CI/CD i automatizirane sigurnosne provjere. Motiviran sam za daljnje usavršavanje u razvoju kvalitetnih, sigurnih i održivih softverskih rješenja."
   },
   "work": {
     "title": "Radno iskustvo",
     "items": [
       {
-        "role": "Stručna praksa",
+        "role": "Stručna praksa – web razvoj",
         "company": "MicroCache",
         "period": "09/2025 - 05/2026",
         "desc": "Tijekom prakse radio sam na razvoju web aplikacija i koristio se s modernim razvojnim alatima i procesima:",
         "bullets": [
-          "Rad na frontend dijelu aplikacija koristeći React",
-          "Razvoj backend aplikacija koristeći Spring Boot",
-          "Rad s bazama podataka (PostgreSQL)",
-          "Korištenje Docker-a za kontejnerizaciju aplikacija",
-          "Sudjelovanje u deploy procesu i testiranju aplikacija",
-          "Upoznavanje s osnovama DevOps-a (CI/CD, serveri, deployment)",
-          "Rad u agilnom okruženju (Scrum, Kanban)",
-          "Korištenje alata Jira za praćenje zadataka"
+          "Razvoj backend funkcionalnosti i REST API-ja u Spring Bootu (Java) uz PostgreSQL bazu podataka",
+          "Izrada i održavanje korisničkog sučelja u Reactu",
+          "Rad u agilnom timu (Scrum, Kanban) uz praćenje zadataka u Jiri",
+          "Kontejnerizacija aplikacija korištenjem Dockera",
+          "Sudjelovanje u procesu deploymenta i testiranja aplikacija",
+          "Upoznavanje s osnovama DevOps prakse: CI/CD, rad s poslužiteljima i deployment"
         ]
       }
     ]
@@ -34,7 +32,7 @@
       {
         "degree": "Programsko inženjerstvo",
         "institution": "Sveučilište Algebra Bernays",
-        "location": "Zagreb, Hrvatska",
+        "location": "Zagreb, Hrvatska · prvostupnik inženjer računarstva (bacc. ing. comp.)",
         "period": "2023 - 2026"
       },
       {
@@ -75,23 +73,23 @@
     "items": [
       {
         "name": "Sales Automation Lab",
-        "desc": "REST API s JWT autentikacijom, uvozom CSV-a i izvještajima o prodaji. Slojevita arhitektura, idempotentan pandas ETL, testovi u CI-ju na SQLiteu i PostgreSQL-u."
+        "desc": "REST API s JWT autentifikacijom, uvozom podataka iz CSV datoteka i generiranjem prodajnih izvještaja. Automatizirani testovi (pytest) izvršavaju se u CI pipelineu (GitHub Actions) nad SQLite i PostgreSQL bazom."
       },
       {
         "name": "Realtime Hospitality System",
-        "desc": "Sustav za narudžbe u restoranu s ulogama administratora, osoblja i kuhinje te ažuriranjem narudžbi u stvarnom vremenu preko WebSocketa (STOMP). Spring Boot REST API s JWT autentikacijom i Flyway migracijama, web klijent u Reactu i TypeScriptu, testovi u GitHub Actions CI-ju."
+        "desc": "Sustav za upravljanje narudžbama u ugostiteljstvu s ulogama administratora, osoblja i kuhinje te ažuriranjem u stvarnom vremenu putem WebSocketa (STOMP). Backend i web klijent razvijeni su kao zasebni repozitoriji."
       },
       {
         "name": "Information Systems Interoperability",
-        "desc": "Spring Boot servis za upravljanje tiketima podrške preko REST-a, SOAP-a i GraphQL-a, uz validaciju XML-a (XSD) i JSON Schema te JWT autentikaciju. Sadrži i gRPC servis za vremenske podatke iz DHMZ XML izvora."
+        "desc": "Servis za upravljanje korisničkim zahtjevima dostupan putem REST, SOAP i GraphQL sučelja, s validacijom XML i JSON shema te zasebnim gRPC servisom za vremensku prognozu."
       },
       {
         "name": "WorldCupStatsApp",
-        "desc": "Desktop aplikacije (WinForms i WPF) za podatke sa Svjetskog prvenstva koje dijele biblioteku za čitanje podataka s REST API-ja ili iz lokalnih JSON datoteka. WinForms prikazuje omiljene igrače (drag and drop) i rang-liste po golovima, žutim kartonima i posjećenosti, a WPF početne postave utakmica."
+        "desc": "Desktop aplikacije za prikaz podataka i statistike sa Svjetskog prvenstva, s dohvaćanjem podataka putem REST API-ja."
       },
       {
         "name": "Sudoku JavaFX",
-        "desc": "Sudoku igra za jednog ili dva igrača; stanje igre razmjenjuje se preko socketa, a chat preko RMI-ja. Spremanje i učitavanje igre, zapis poteza u XML za ponovni prikaz i generiranje HTML dokumentacije pomoću refleksije."
+        "desc": "Sudoku igra za jednog ili dva igrača s mrežnom sinkronizacijom stanja putem socketa, chatom preko RMI-ja, spremanjem i učitavanjem igre te generiranom dokumentacijom."
       }
     ]
   },

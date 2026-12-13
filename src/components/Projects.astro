@@ -4,7 +4,7 @@ const projekti = [
         naziv: "Sales Automation Lab",
         ikona: "/icons/data.svg",
         tehnologije: ["Python", "FastAPI", "PostgreSQL", "SQLAlchemy", "pandas", "Docker"],
-        opis: "REST API s JWT autentikacijom, uvozom CSV-a i izvještajima o prodaji. Slojevita arhitektura, idempotentan pandas ETL, testovi u CI-ju na SQLiteu i PostgreSQL-u.",
+        opis: "REST API s JWT autentifikacijom, uvozom podataka iz CSV datoteka i generiranjem prodajnih izvještaja. Automatizirani testovi (pytest) izvršavaju se u CI pipelineu (GitHub Actions) nad SQLite i PostgreSQL bazom.",
         linkovi: [
             { url: "https://github.com/LovricA10/sales-automation-lab" },
         ],
@@ -13,7 +13,7 @@ const projekti = [
         naziv: "Realtime Hospitality System",
         ikona: "/icons/backend.svg",
         tehnologije: ["Java", "Spring Boot", "PostgreSQL", "WebSocket", "React", "TypeScript"],
-        opis: "Sustav za narudžbe u restoranu s ulogama administratora, osoblja i kuhinje te ažuriranjem narudžbi u stvarnom vremenu preko WebSocketa (STOMP). Spring Boot REST API s JWT autentikacijom i Flyway migracijama, web klijent u Reactu i TypeScriptu, testovi u GitHub Actions CI-ju.",
+        opis: "Sustav za upravljanje narudžbama u ugostiteljstvu s ulogama administratora, osoblja i kuhinje te ažuriranjem u stvarnom vremenu putem WebSocketa (STOMP). Backend i web klijent razvijeni su kao zasebni repozitoriji.",
         linkovi: [
             { oznaka: "Backend", url: "https://github.com/LovricA10/realtime-hospitality-system" },
             { oznaka: "Web", url: "https://github.com/LovricA10/realtime-hospitality-system-web" },
@@ -23,7 +23,7 @@ const projekti = [
         naziv: "Information Systems Interoperability",
         ikona: "/icons/web.svg",
         tehnologije: ["Java", "Spring Boot", "REST", "SOAP", "GraphQL", "gRPC"],
-        opis: "Spring Boot servis za upravljanje tiketima podrške preko REST-a, SOAP-a i GraphQL-a, uz validaciju XML-a (XSD) i JSON Schema te JWT autentikaciju. Sadrži i gRPC servis za vremenske podatke iz DHMZ XML izvora.",
+        opis: "Servis za upravljanje korisničkim zahtjevima dostupan putem REST, SOAP i GraphQL sučelja, s validacijom XML i JSON shema te zasebnim gRPC servisom za vremensku prognozu.",
         linkovi: [
             { url: "https://github.com/LovricA10/information-systems-interoperability" },
         ],
@@ -32,7 +32,7 @@ const projekti = [
         naziv: "WorldCupStatsApp",
         ikona: "/icons/monitor.svg",
         tehnologije: ["C#", ".NET 8", "WinForms", "WPF", "RestSharp"],
-        opis: "Desktop aplikacije (WinForms i WPF) za podatke sa Svjetskog prvenstva koje dijele biblioteku za čitanje podataka s REST API-ja ili iz lokalnih JSON datoteka. WinForms prikazuje omiljene igrače (drag and drop) i rang-liste po golovima, žutim kartonima i posjećenosti, a WPF početne postave utakmica.",
+        opis: "Desktop aplikacije za prikaz podataka i statistike sa Svjetskog prvenstva, s dohvaćanjem podataka putem REST API-ja.",
         linkovi: [
             { url: "https://github.com/LovricA10/WorldCupStatsApp" },
         ],
@@ -41,7 +41,7 @@ const projekti = [
         naziv: "Sudoku JavaFX",
         ikona: "/icons/grid.svg",
         tehnologije: ["Java", "JavaFX", "Maven", "RMI", "XML"],
-        opis: "Sudoku igra za jednog ili dva igrača; stanje igre razmjenjuje se preko socketa, a chat preko RMI-ja. Spremanje i učitavanje igre, zapis poteza u XML za ponovni prikaz i generiranje HTML dokumentacije pomoću refleksije.",
+        opis: "Sudoku igra za jednog ili dva igrača s mrežnom sinkronizacijom stanja putem socketa, chatom preko RMI-ja, spremanjem i učitavanjem igre te generiranom dokumentacijom.",
         linkovi: [
             { url: "https://github.com/LovricA10/Sudoku-JavaFX" },
         ],

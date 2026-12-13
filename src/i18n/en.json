@@ -5,25 +5,23 @@
   },
   "about": {
     "title": "About Me",
-    "text": "Bachelor in applied computer engineering (Bacc. ing. comp.)\nSoftware engineering graduate focused on backend development. Experienced in Java (Spring Boot), C#/.NET and Python (FastAPI, SQLAlchemy, pandas). During my internship at MicroCache I worked on backend and frontend features with Spring Boot, React and PostgreSQL, containerized applications with Docker and worked in an agile team (Scrum, Kanban). I also build personal backend projects in Python with automated tests and CI."
+    "text": "Bachelor of applied computer engineering focused on software development, primarily backend. During my internship at MicroCache, I gained hands-on experience developing applications with Spring Boot, React and PostgreSQL, as well as testing and deploying them in an agile environment. Through university and personal projects, I have built my knowledge of C#/.NET, Python (FastAPI) and Java technologies. I have a basic knowledge of Linux – in my work I use the command line (Git Bash) and shell scripts – and hands-on experience with production deployment of applications using Docker, CI/CD and automated security checks. I am motivated to keep improving at building high-quality, secure and maintainable software solutions."
   },
   "work": {
     "title": "Work Experience",
     "items": [
       {
-        "role": "Internship",
+        "role": "Internship – Web Development",
         "company": "MicroCache",
         "period": "09/2025 - 05/2026",
         "desc": "During the internship, I worked on web application development using modern development tools and processes:",
         "bullets": [
-          "Frontend development using React",
-          "Backend development using Spring Boot",
-          "Database work (PostgreSQL)",
-          "Using Docker for application containerization",
-          "Participating in deployment and testing processes",
-          "Introduction to DevOps fundamentals (CI/CD, servers, deployment)",
-          "Working in an agile environment (Scrum, Kanban)",
-          "Using Jira for task tracking"
+          "Developing backend features and REST APIs in Spring Boot (Java) with a PostgreSQL database",
+          "Building and maintaining the user interface in React",
+          "Working in an agile team (Scrum, Kanban) and tracking tasks in Jira",
+          "Containerizing applications with Docker",
+          "Taking part in the application deployment and testing process",
+          "Learning DevOps fundamentals: CI/CD, working with servers and deployment"
         ]
       }
     ]
@@ -34,7 +32,7 @@
       {
         "degree": "Software Engineering",
         "institution": "Algebra Bernays University",
-        "location": "Zagreb, Croatia",
+        "location": "Zagreb, Croatia · Bachelor of applied computer engineering (bacc. ing. comp.)",
         "period": "2023 - 2026"
       },
       {
@@ -75,23 +73,23 @@
     "items": [
       {
         "name": "Sales Automation Lab",
-        "desc": "REST API with JWT auth, CSV import and sales reports. Layered architecture, idempotent pandas ETL, tests in CI against SQLite and PostgreSQL."
+        "desc": "REST API with JWT authentication, CSV data import and sales report generation. Automated tests (pytest) run in a CI pipeline (GitHub Actions) against SQLite and PostgreSQL databases."
       },
       {
         "name": "Realtime Hospitality System",
-        "desc": "Restaurant ordering system with admin, staff and kitchen roles and real-time order updates over WebSocket (STOMP). Spring Boot REST API with JWT auth and Flyway migrations, React and TypeScript web client, tests in GitHub Actions CI."
+        "desc": "Order management system for the hospitality industry with admin, staff and kitchen roles and real-time updates over WebSocket (STOMP). The backend and the web client are developed as separate repositories."
       },
       {
         "name": "Information Systems Interoperability",
-        "desc": "Spring Boot service for managing support tickets over REST, SOAP and GraphQL, with XML (XSD) and JSON Schema validation and JWT auth. Also includes a gRPC service for weather data from the DHMZ XML feed."
+        "desc": "Service for managing user requests, available through REST, SOAP and GraphQL interfaces, with XML and JSON schema validation and a separate gRPC service for weather forecasts."
       },
       {
         "name": "WorldCupStatsApp",
-        "desc": "Desktop apps (WinForms and WPF) for World Cup data that share a library for reading data from a REST API or local JSON files. WinForms shows favorite players (drag and drop) and rankings by goals, yellow cards and attendance; WPF shows match starting lineups."
+        "desc": "Desktop applications for displaying World Cup data and statistics, fetching data through a REST API."
       },
       {
         "name": "Sudoku JavaFX",
-        "desc": "Sudoku game for one or two players; game state is exchanged over sockets and chat runs over RMI. Saving and loading games, recording moves to XML for replay and generating HTML documentation with reflection."
+        "desc": "Sudoku game for one or two players with network state synchronization over sockets, chat over RMI, saving and loading games, and generated documentation."
       }
     ]
   },
