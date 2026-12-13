@@ -5,7 +5,7 @@
   },
   "about": {
     "title": "O meni",
-    "text": "Prvostupnik inženjer računarstva usmjeren na razvoj softvera, prvenstveno backend. Tijekom stručne prakse u tvrtki MicroCache stekao sam praktično iskustvo u razvoju aplikacija u Spring Bootu, Reactu i PostgreSQL-u te u njihovom testiranju i deploymentu u agilnom okruženju. Kroz fakultetske i vlastite projekte razvijao sam znanje C#/.NET, Python (FastAPI) i Java tehnologija. Linux poznajem na osnovnoj razini – u radu koristim naredbeni redak (Git Bash) i Shell skripte, a imam i praktično iskustvo s produkcijskim deploymentom aplikacija uz Docker, CI/CD i automatizirane sigurnosne provjere. Motiviran sam za daljnje usavršavanje u razvoju kvalitetnih, sigurnih i održivih softverskih rješenja."
+    "text": "Prvostupnik inženjer računarstva usmjeren na razvoj softvera, prvenstveno backend. Tijekom stručne prakse u tvrtki MicroCache stekao sam praktično iskustvo u razvoju aplikacija u Spring Bootu, Reactu i PostgreSQL-u te u njihovom testiranju i deploymentu u agilnom okruženju. Kroz fakultetske i vlastite projekte razvijao sam znanje C#/.NET, Python (FastAPI) i Java tehnologija. Imam praktično iskustvo s Linuxom – u radu koristim naredbeni redak (Git Bash) i Shell skripte za automatizaciju te postavljam aplikacije na Linux poslužitelje uz Docker, CI/CD i automatizirane sigurnosne provjere. Motiviran sam za daljnje usavršavanje u razvoju kvalitetnih, sigurnih i održivih softverskih rješenja."
   },
   "work": {
     "title": "Radno iskustvo",
@@ -20,8 +20,8 @@
           "Izrada i održavanje korisničkog sučelja u Reactu",
           "Rad u agilnom timu (Scrum, Kanban) uz praćenje zadataka u Jiri",
           "Kontejnerizacija aplikacija korištenjem Dockera",
-          "Sudjelovanje u procesu deploymenta i testiranja aplikacija",
-          "Upoznavanje s osnovama DevOps prakse: CI/CD, rad s poslužiteljima i deployment"
+          "Deployment i testiranje aplikacija",
+          "Rad s CI/CD procesima i poslužiteljima"
         ]
       }
     ]

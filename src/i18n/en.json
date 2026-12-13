@@ -5,7 +5,7 @@
   },
   "about": {
     "title": "About Me",
-    "text": "Bachelor of applied computer engineering focused on software development, primarily backend. During my internship at MicroCache, I gained hands-on experience developing applications with Spring Boot, React and PostgreSQL, as well as testing and deploying them in an agile environment. Through university and personal projects, I have built my knowledge of C#/.NET, Python (FastAPI) and Java technologies. I have a basic knowledge of Linux – in my work I use the command line (Git Bash) and shell scripts – and hands-on experience with production deployment of applications using Docker, CI/CD and automated security checks. I am motivated to keep improving at building high-quality, secure and maintainable software solutions."
+    "text": "Bachelor of applied computer engineering focused on software development, primarily backend. During my internship at MicroCache, I gained hands-on experience developing applications with Spring Boot, React and PostgreSQL, as well as testing and deploying them in an agile environment. Through university and personal projects, I have built my knowledge of C#/.NET, Python (FastAPI) and Java technologies. I have hands-on experience with Linux – I use the command line (Git Bash) and shell scripts for automation, and I deploy applications to Linux servers using Docker, CI/CD and automated security checks. I am motivated to keep improving at building high-quality, secure and maintainable software solutions."
   },
   "work": {
     "title": "Work Experience",
@@ -20,8 +20,8 @@
           "Building and maintaining the user interface in React",
           "Working in an agile team (Scrum, Kanban) and tracking tasks in Jira",
           "Containerizing applications with Docker",
-          "Taking part in the application deployment and testing process",
-          "Learning DevOps fundamentals: CI/CD, working with servers and deployment"
+          "Deployment and testing of applications",
+          "Working with CI/CD processes and servers"
         ]
       }
     ]
